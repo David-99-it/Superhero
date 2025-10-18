@@ -1,0 +1,57 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    position: relative;
+    background-color: lightgreen;
+  background: 
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), /* затемнение */
+    url("https://i.pinimg.com/1200x/12/31/e4/1231e45c08df402568094e9fee19c1c6.jpg");
+  background-size: cover;
+  background-position: center;
+  background-size: cover;
+  color: white;
+   background-attachment: fixed; 
+}
+
+html {
+  scroll-behavior: smooth; /* плавная прокрутка при переходе по ссылке */
+}
+
+section {
+  height: 100vh; /* каждый раздел занимает весь экран */
+  padding: 50px;
+}
+
+.bottom_home {
+    position: fixed;      /* фиксируем кнопку на экране */
+    right: 20px;          /* отступ справа */
+    bottom: 20px;         /* отступ снизу */
+    padding: 10px 20px;   /* размер кнопки */
+    font-size: 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Эффект при наведении */
+.bottom_home:hover {
+    background-color: #0056b3;
+}
+
+.navigation {
+  background-color: rgba(0, 0, 255, 0.2); /* прозрачный синий фон */
+  padding: 10px;
+}
+
+
+
+nav{
+  position: fixed;
+  right: 10px;
+}

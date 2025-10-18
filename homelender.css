@@ -1,0 +1,19 @@
+body {
+    font-size: 20px;
+    background-color: lightcoral;
+  background: 
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), /* затемнение */
+    url("https://avatars.mds.yandex.net/i?id=9187096329308ca2ff99596b17f90ca02b1a6981-7045590-images-thumbs&n=13");
+ background-size: cover;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed; 
+}
+
+h1 {
+    color: white;
+}
+
+p {
+    color: white;
+}

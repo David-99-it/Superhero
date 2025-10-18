@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <style>
+      .main_menu {
+          font-weight: bold;
+          font-size: 20px;
+          color: #f7f7f7;
+          padding: 20px;
+      }
+
+      .main_menu ul.superheroes {
+          font-weight: bold;
+          font-size: 16px;
+          margin-left: 20px;
+      }
+
+      nav a {
+          margin-right: 20px;
+          text-decoration: none;
+          font-weight: bold;
+      }
+
+      html {
+          scroll-behavior: smooth;
+      }
+
+      section {
+          padding: 50px;
+          min-height: 100vh;
+      }
+    </style>
+</head>
+<body>
+    <!-- Меню -->
+    <nav class="navigation">
+      <a href="#heroes">Герои</a>
+      <a href="#about">О нас</a>
+      <a href="#contact">Реклама</a>
+    </nav>
+
+    <!-- Разделы -->
+    <section id="home">
+      <h1>Главная</h1>
+      <p>Добро пожаловать на наш сайт!</p>     
+    </section>
+
+    <section id="heroes">
+        <div class="main_menu">
+            <p>На этом сайте мы расскажем о самых интересных и популярных супергероях </p>
+            <img src="">
+            <p>Вот список наших любимых героев: </p>
+            <style>
+.superheroes a {
+  color: white;          /* Цвет текста */
+  text-decoration: none; /* Убирает подчеркивание */
+}
+
+.superheroes a:hover {
+  color: red;            /* Цвет при наведении */
+}
+
+.superheroes a:visited {
+  color: yellow;          /* Цвет для уже посещённых ссылок */
+}
+</style>
+
+<ul class="superheroes">
+  <li><a href="Spiderman.html">Человек паук</a></li>
+  <li><a href="superman.html">Супермен</a></li>
+  <li><a href="ironman.html">Железный человек</a></li>
+  <li><a href="batman.html">Бэтмэн</a></li>
+  <li><a href="homelender.html">Патриот</a></li>
+</ul>
+        </div>
+        <button class="bottom_home" onclick="scrollToTop()">Наверх</button>
+    </section>
+
+    <section id="about">
+      <h1>О нас</h1>
+      <p>Это наш первый сайт создали: Давид и Ариет</p>
+        <button class="bottom_home" onclick="scrollToTop()">Наверх</button>
+    </section>
+
+    <section id="contact">
+      <h1>Реклама</h1>
+      <p>Здесь могла быть ваша реклама...</p>
+        <button class="bottom_home" onclick="scrollToTop()">Наверх</button>
+    </section>
+</body>
+</html>
